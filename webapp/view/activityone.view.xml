@@ -1,0 +1,48 @@
+<mvc:View controllerName="activityone.controller.activityone"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:form="sap.ui.layout.form" 
+    xmlns:l="sap.ui.layout"
+    xmlns:core="sap.ui.core" >
+    
+    <Page id="page" title="{i18n>title}">
+    <content>
+
+    <form:SimpleForm id="form" layout="ResponsiveGridLayout" labelSpanL="2" labelSpanM="2" emptySpanL="3">
+
+    
+        <Label text="Name" id="nameInput" textAlign="Center" vAlign="Middle"/>
+        <Input id="inpName" width="100%" placeholder="Enter your name" fieldWidth="80%"/>
+        
+        <Label text="Street/no" id="streetInput" textAlign="Center" vAlign="Middle"/>
+        <Input id="inpstreet" placeholder="Enter street" fieldWidth="70%" width="100%">
+        </Input>
+        <Input id="inpNo" placeholder="Enter street no" fieldWidth="100%" width="100%" textDirection="LTR" textAlign="Begin">
+        </Input>
+        <Label text="Zip code/City" id="inpzipcity" textAlign="Center" vAlign="Middle"/>
+        <l:Grid id="_IDGenGrid" defaultSpan="L12 M12 S12" hSpacing="0" vSpacing="0">
+        <Input id="inpzip" placeholder="Enter ZIP Code" class="sapUiTinyMarginEnd">
+        <layoutData><l:GridData id="_IDGenGridData" span="L3 M3 S12"/></layoutData>
+        </Input>
+        <Input id="inpcity" placeholder="Enter City">
+         <layoutData><l:GridData id="_IDGenGridData1" span="L9 M9 S12" /></layoutData>
+        </Input>
+        </l:Grid>
+        <Label text="Country" id="inpcountry" textAlign="Center" vAlign="Middle"/>
+        <Select id="countrySelect" selectedKey="" forceSelection="false">
+         <items>
+          <core:Item id="EN" text="England"/> 
+          <core:Item id="GE" text="Germany"/>
+          <core:Item id="US" text="USA"/>
+          <core:Item id="PH" text="Philippines"/>
+         </items>
+        </Select>
+     </form:SimpleForm>
+     <Toolbar id="button">
+    <ToolbarSpacer id="_IDGenToolbarSpacer"/>
+    <Button id="Save" text="Save" type="Accept" press=".onPress"/>
+    <Button id="Clear" text="Clear" type="Reject" press=".onClear"/>
+    </Toolbar>
+    </content>
+    </Page>
+</mvc:View>
